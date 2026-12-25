@@ -41,7 +41,7 @@ A smartphone system shifts cost from capital to operating expense. You already o
 | Pre-launch, until 31 December 2026 | ₹7,999 | Unlimited | Unlimited |
 | From launch on 1 January 2027 | ₹11,999 | Unlimited | Unlimited |
 
-Every scan includes the skin analysis report at no extra charge, so the bill does not rise with use.
+Every scan includes the skin analysis report at no extra charge, so the bill does not rise with use. Clinics that sign up before 1 January 2027 keep ₹7,999 a month for 12 months.
 
 There is no room to build, no import, and adding a branch means adding a login or device rather than buying hardware. We discuss the branch question in [standardising imaging across clinic branches](/blog/standardising-imaging-across-clinic-branches/).
 
