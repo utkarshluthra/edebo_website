@@ -14,7 +14,7 @@
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#111111">
 <link rel="preload" href="assets/models/head-model.glb" as="fetch" crossorigin>
-<link rel="stylesheet" href="assets/css/home.css?v=20261225">
+<link rel="stylesheet" href="assets/css/home.css?v=20261225b">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Edebo">
@@ -91,6 +91,7 @@
           <span class="superlative">India's first</span>
           <h1><span class="nowrap">Phone-enabled</span> <span class="hl-y">3D imaging</span> for clinics.</h1>
           <p class="lede">Your phone becomes a clinical 3D scanner. No rig, no booth.</p>
+          <a class="golive" href="#launch"><span data-when="pre"><b>Launching 1 January 2027</b><span class="golive__t js-launch-mini" aria-hidden="true"></span></span><span data-when="live" hidden><b>Edebo is live</b></span></a>
           <div class="stage__ctas">
             <a class="btn btn--yellow btn--lg" href="#waitlist">Join waitlist <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="btn btn--line btn--lg" href="#demo">Try the compare view</a>
@@ -132,6 +133,24 @@
             <ellipse cx="300" cy="300" rx="70" ry="82" stroke="#A78BFA" opacity=".6"/>
           </g>
         </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LAUNCH: the scanned face rebuilds as the date (08-launch.js) ================= -->
+<section class="launch on-dark" id="launch" aria-labelledby="launchTitle">
+  <div class="launch__pin">
+    <div class="launch__stage" aria-hidden="true"><canvas id="launchCanvas"></canvas><span class="launch__flat"><span data-when="pre">1 JAN</span><span data-when="live" hidden>LIVE</span></span></div>
+    <div class="wrap launch__top"><h2 id="launchTitle"><span data-when="pre">Edebo launches on 1 January 2027.</span><span data-when="live" hidden>Edebo is live.</span></h2></div>
+    <div class="wrap launch__foot">
+      <div class="cd" data-when="pre" role="img" aria-label="Countdown to launch on 1 January 2027">
+        <div><b data-cd="d"></b><span>Days</span></div><div><b data-cd="h"></b><span>Hours</span></div><div><b data-cd="m"></b><span>Minutes</span></div><div><b data-cd="s"></b><span>Seconds</span></div>
+      </div>
+      <div class="launch__cta">
+        <p data-when="pre">Sign up before launch and keep ₹7,999/month for 12 months.</p>
+        <a class="btn btn--yellow btn--lg" href="#waitlist" data-when="pre">Join waitlist</a>
+        <a class="btn btn--yellow btn--lg" href="#pricing" data-when="live" hidden>See pricing</a>
       </div>
     </div>
   </div>
@@ -557,10 +576,11 @@
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="assets/js/home/01-hero-and-compare.js"></script>
 <script src="assets/js/home/02-studio-3d.js"></script>
-<script src="assets/js/home/03-interactions.js?v=20261225"></script>
+<script src="assets/js/home/03-interactions.js?v=20261225b"></script>
 <script src="assets/js/home/04-scroll-choreography.js"></script>
 <script src="assets/js/home/05-how-it-works-3d.js"></script>
 <script src="assets/js/home/06-nav-and-waitlist.js"></script>
 <script src="assets/js/home/07-preloader-and-logo.js"></script>
+<script src="assets/js/home/08-launch.js"></script>
 </body>
 </html>

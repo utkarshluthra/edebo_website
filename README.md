@@ -78,6 +78,7 @@ The one rule that keeps this tidy: **anything a visitor can load lives in `site/
 | `05-how-it-works-3d.js` | The four "How it works" 3D renders |
 | `06-nav-and-waitlist.js` | Mobile menu and the waitlist form |
 | `07-preloader-and-logo.js` | Preloader exit and the nav logo spin |
+| `08-launch.js` | Launch section: scanned face rebuilds as "1 JAN", live countdown, automatic switch to the live state on 1 Jan 2027 IST |
 
 These are classic scripts that share global variables, so later files can use what earlier files define. If you add a file, give it the next number and add a `<script>` tag in the same order at the bottom of `index.html`.
 

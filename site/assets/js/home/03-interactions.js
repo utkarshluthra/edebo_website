@@ -159,6 +159,7 @@ document.querySelectorAll('[data-when]').forEach(function(el){el.hidden=(el.getA
     var per=PRICE/n;document.getElementById('oPer').textContent='₹'+(per<10?per.toFixed(2):inr(per));
     var mo=pkg/PRICE;document.getElementById('oMonths').textContent=mo>=10?Math.round(mo):mo.toFixed(1);fill(s);fill(k);}
   s.addEventListener('input',upd);k.addEventListener('input',upd);upd();
+  window.addEventListener('edebo:launch',function(){PRICE=11999;upd();});
 })();
 
 /* ---------- comparison focus ---------- */
