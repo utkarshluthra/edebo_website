@@ -1093,3 +1093,13 @@ body{overflow-x:clip}
 .launch__foot:has(.cd[hidden]){justify-content:center}
 @media (max-width:860px){.launch__stage{inset:17% 0 37%}.launch__foot{flex-direction:column;align-items:center;gap:24px}.launch__cta{flex-direction:column;gap:16px;text-align:center}.cd span{font-size:12px}.golive__t{display:block;margin:4px 0 0}}
 @media (prefers-reduced-motion:reduce){.launch{height:auto}.launch__pin{position:relative}.golive b,.cd b i{animation:none!important}}
+
+/* pre-launch discount */
+.one__was{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:18px 0 0}
+.one__was s{font-family:var(--f-display);font-weight:600;font-size:1.5rem;color:var(--on-dark-soft);text-decoration-thickness:2px;text-decoration-color:var(--soft)}
+.one__was b{font-size:15px;color:var(--lilac-hi)}
+.one__was:not([hidden]) + .tier__price{margin-top:8px}
+.launch__cta s{text-decoration-color:var(--soft)}.launch__cta p b{color:#fff}
+
+/* who and pricing now sit together on the same ground */
+#who{padding-bottom:0}

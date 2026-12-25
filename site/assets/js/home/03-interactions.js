@@ -147,8 +147,8 @@ function vaultScroll(){if(!vault)return;var r=secSec.getBoundingClientRect(),vh=
   (function fr(t){if(vis){var w=cv.width,h=cv.height;cx.clearRect(0,0,w,h);var sw=((t*0.00025)%1)*2.4-1.2;pts.forEach(function(p){var on=Math.max(0,1-Math.abs(p[1]-sw)*5);cx.fillStyle='rgba('+Math.round(167+80*on)+','+Math.round(139+100*on)+',250,'+(0.35+0.65*on).toFixed(2)+')';cx.beginPath();cx.arc(w/2+p[0]*w*0.36,h/2+p[1]*h*0.36,(1.6+2.2*on)*(w/400),0,6.283);cx.fill();});}if(!reduce)requestAnimationFrame(fr);})(0);
 })();
 
-/* ---------- launch pricing: 7,999 until launch, 11,999 from 1 Jan 2027 00:00 IST ---------- */
-var LAUNCHED=Date.now()>=Date.parse('2027-01-01T00:00:00+05:30'),PRICE=LAUNCHED?11999:7999;
+/* ---------- launch pricing: 7,999 until launch, 15,000 from 1 Jan 2027 00:00 IST ---------- */
+var LAUNCHED=Date.now()>=Date.parse('2027-01-01T00:00:00+05:30'),PRICE=LAUNCHED?15000:7999;
 document.querySelectorAll('[data-when]').forEach(function(el){el.hidden=(el.getAttribute('data-when')==='live')!==LAUNCHED;});
 
 /* ---------- practice calculator ---------- */
@@ -159,7 +159,7 @@ document.querySelectorAll('[data-when]').forEach(function(el){el.hidden=(el.getA
     var per=PRICE/n;document.getElementById('oPer').textContent='₹'+(per<10?per.toFixed(2):inr(per));
     var mo=pkg/PRICE;document.getElementById('oMonths').textContent=mo>=10?Math.round(mo):mo.toFixed(1);fill(s);fill(k);}
   s.addEventListener('input',upd);k.addEventListener('input',upd);upd();
-  window.addEventListener('edebo:launch',function(){PRICE=11999;upd();});
+  window.addEventListener('edebo:launch',function(){PRICE=15000;upd();});
 })();
 
 /* ---------- comparison focus ---------- */

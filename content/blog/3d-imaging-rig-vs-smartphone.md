@@ -80,4 +80,4 @@ Whatever you choose, ask every vendor these questions:
 
 ## Where Edebo sits
 
-Edebo is a smartphone-based system built for Indian aesthetic clinics. It captures face, hairline and body; returns volume, symmetry and contour measurements and a skin analysis report with every scan; aligns follow-up scans for comparison; and keeps data encrypted, stored and processed in India, never used to train models. One plan with unlimited scans and tests: ₹7,999 a month before launch and ₹11,999 a month from 1 January 2027.
+Edebo is a smartphone-based system built for Indian aesthetic clinics. It captures face, hairline and body; returns volume, symmetry and contour measurements and a skin analysis report with every scan; aligns follow-up scans for comparison; and keeps data encrypted, stored and processed in India, never used to train models. One plan with unlimited scans and tests: ₹7,999 a month before launch and ₹15,000 a month from 1 January 2027.

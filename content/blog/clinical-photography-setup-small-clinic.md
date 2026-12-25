@@ -68,4 +68,4 @@ The weakest point in most small clinics is not the camera but where images end u
 
 ## What it costs
 
-A backdrop, two LED panels, stands and a stool can usually be put together for a modest one-time spend. A phone-based 3D subscription such as Edebo costs ₹7,999 a month before launch and ₹11,999 a month from 1 January 2027, with unlimited scans and tests. Compared with a dedicated imaging room, that is a small fraction of the cost, as we show in [the cost of 3D imaging for clinics in India](/blog/cost-of-3d-imaging-for-clinics-india/).
+A backdrop, two LED panels, stands and a stool can usually be put together for a modest one-time spend. A phone-based 3D subscription such as Edebo costs ₹7,999 a month before launch and ₹15,000 a month from 1 January 2027, with unlimited scans and tests. Compared with a dedicated imaging room, that is a small fraction of the cost, as we show in [the cost of 3D imaging for clinics in India](/blog/cost-of-3d-imaging-for-clinics-india/).

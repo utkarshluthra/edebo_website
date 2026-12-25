@@ -7,7 +7,7 @@ keyword: "3D imaging cost India"
 tags: [cost, pricing, buying guide, roi]
 faq:
   - q: "How much does a 3D imaging system cost in India?"
-    a: "Fixed multi-camera rigs are a capital purchase usually quoted in foreign currency, with service and licence fees on top. Phone-based systems run on subscriptions; Edebo has one plan with unlimited scans and tests, at ₹7,999 a month before launch and ₹11,999 a month from 1 January 2027, before taxes."
+    a: "Fixed multi-camera rigs are a capital purchase usually quoted in foreign currency, with service and licence fees on top. Phone-based systems run on subscriptions; Edebo has one plan with unlimited scans and tests, at ₹7,999 a month before launch and ₹15,000 a month from 1 January 2027, before taxes."
   - q: "How do I work out payback on 3D imaging?"
     a: "Estimate how many additional packages or follow-up renewals a month the system helps you convert, multiply by your average package value, and compare that with the monthly cost."
   - q: "Are skin analysis reports charged extra on Edebo?"
@@ -39,7 +39,7 @@ A smartphone system shifts cost from capital to operating expense. You already o
 | Period | Price per month | Scans | Tests |
 |---|---|---|---|
 | Pre-launch, until 31 December 2026 | ₹7,999 | Unlimited | Unlimited |
-| From launch on 1 January 2027 | ₹11,999 | Unlimited | Unlimited |
+| From launch on 1 January 2027 | ₹15,000 | Unlimited | Unlimited |
 
 Every scan includes the skin analysis report at no extra charge, so the bill does not rise with use. Clinics that sign up before 1 January 2027 keep ₹7,999 a month for 12 months.
 
@@ -58,7 +58,7 @@ Then:
 
 > Monthly return = (extra conversions + extra renewals) × average package value
 
-**Worked example.** A clinic paying ₹11,999 a month with an average package of ₹18,000 covers the subscription with one additional package a month, because one package equals about 1.5 months of the plan by value. On package margin rather than value, allow for about two. We go deeper, including how to measure the uplift honestly, in the [ROI of 3D imaging for aesthetic clinics](/blog/roi-of-3d-imaging-aesthetic-clinic/).
+**Worked example.** A clinic paying ₹15,000 a month with an average package of ₹18,000 covers the subscription with one additional package a month, because one package equals about 1.2 months of the plan by value. On package margin rather than value, allow for about two. We go deeper, including how to measure the uplift honestly, in the [ROI of 3D imaging for aesthetic clinics](/blog/roi-of-3d-imaging-aesthetic-clinic/).
 
 ## Hidden costs to check with any vendor
 
