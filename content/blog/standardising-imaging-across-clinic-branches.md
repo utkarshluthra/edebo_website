@@ -80,4 +80,4 @@ The imaging lead role matters most. Head office can write a protocol, but only s
 
 ## Planning for scale
 
-Edebo's clinics and platforms plan, at ₹25,000 a month, includes up to 10 practitioner profiles with four devices each and 5,000 scans, with an organisation dashboard and role controls. Larger volumes are billed in falling slabs. For chains, that turns imaging into a predictable operating cost instead of a capital project per branch. See [the cost of 3D imaging for clinics in India](/blog/cost-of-3d-imaging-for-clinics-india/).
+Edebo has one plan with unlimited scans and tests, at ₹7,999 a month before launch and ₹11,999 a month from 1 January 2027, so the bill does not rise with scan volume. For chains, that turns imaging into a predictable operating cost instead of a capital project per branch. See [the cost of 3D imaging for clinics in India](/blog/cost-of-3d-imaging-for-clinics-india/).

@@ -11,7 +11,7 @@ faq:
   - q: "Is skin analysis a diagnosis?"
     a: "No. Skin analysis describes visible features consistently. Diagnosis and treatment decisions remain with the dermatologist."
   - q: "Does Edebo charge extra for skin analysis?"
-    a: "No. Every Edebo scan returns its 3D model, a skin profile and a skin analysis report at the same scan rate."
+    a: "No. Every Edebo scan returns its 3D model, a skin profile and a skin analysis report at no extra charge."
 ---
 
 Skin analysis has become a common part of dermatology and aesthetic consultations, from dedicated analysis machines to app-based tools. Used well, it gives clinicians and patients a consistent way to describe the skin and track change. Used badly, it becomes a sales gimmick. Here is what it actually does.
@@ -60,7 +60,7 @@ Skin analysis is most valuable when it is planned into the whole course, not jus
 3. **Milestone reviews**: side-by-side comparison of maps and scores with the baseline.
 4. **Maintenance**: periodic captures to catch relapse early, especially for pigmentation.
 
-Because Edebo includes skin analysis in every scan at the same rate, there is no cost reason to skip it at any of these points. The more consistent the timing and conditions, the more useful the trend becomes.
+Because Edebo includes skin analysis in every scan at no extra charge, there is no cost reason to skip it at any of these points. The more consistent the timing and conditions, the more useful the trend becomes.
 
 ## How to present skin analysis to patients
 

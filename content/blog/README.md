@@ -44,5 +44,5 @@ npm run dev        # build, then preview at http://localhost:8080/blog/
 - Write for dermatologists, plastic surgeons, clinic owners and aesthetic industry teams in India.
 - Edebo is a measurement and visualisation tool, not a diagnostic device. Avoid "diagnose", "clinically validated", "most accurate".
 - Cite published research by name rather than inventing numbers. Edebo's own validation figures are not yet published.
-- On public pages, show plan scan limits only as multiples (2x Starter, 10x Starter).
+- Edebo has one public price: ₹11,999 a month with unlimited scans and tests, from launch on 1 January 2027 (₹7,999 a month before launch). Do not mention the old Starter, Pro, Premium or platform plans.
 - Link every new post to at least three existing posts, and add a link back to it from one or two older posts.

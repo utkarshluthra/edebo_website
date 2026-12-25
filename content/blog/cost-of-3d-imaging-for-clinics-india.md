@@ -7,11 +7,11 @@ keyword: "3D imaging cost India"
 tags: [cost, pricing, buying guide, roi]
 faq:
   - q: "How much does a 3D imaging system cost in India?"
-    a: "Fixed multi-camera rigs are a capital purchase usually quoted in foreign currency, with service and licence fees on top. Phone-based systems run on subscriptions; Edebo's practitioner plans are ₹1,999, ₹4,999 and ₹9,999 a month before taxes."
+    a: "Fixed multi-camera rigs are a capital purchase usually quoted in foreign currency, with service and licence fees on top. Phone-based systems run on subscriptions; Edebo has one plan with unlimited scans and tests, at ₹7,999 a month before launch and ₹11,999 a month from 1 January 2027, before taxes."
   - q: "How do I work out payback on 3D imaging?"
     a: "Estimate how many additional packages or follow-up renewals a month the system helps you convert, multiply by your average package value, and compare that with the monthly cost."
   - q: "Are skin analysis reports charged extra on Edebo?"
-    a: "No. Every Edebo scan returns the 3D model, a skin profile and a skin analysis report at the same scan rate."
+    a: "No. Every Edebo scan returns the 3D model, a skin profile and a skin analysis report. Scans and tests are unlimited."
 ---
 
 Cost is the reason most Indian clinics have never used 3D imaging. For years it meant a capital purchase, priced in dollars or euros, plus a dedicated room. This article lays out what each option really costs, so you can decide with numbers rather than a sales pitch.
@@ -34,16 +34,14 @@ For a large surgical centre this can work. For most dermatology and aesthetic cl
 
 ## The cost of a phone-based subscription
 
-A smartphone system shifts cost from capital to operating expense. You already own the phone. Edebo's plans:
+A smartphone system shifts cost from capital to operating expense. You already own the phone. Edebo has one plan:
 
-| Plan | Price per month | Scan allowance | Devices |
+| Period | Price per month | Scans | Tests |
 |---|---|---|---|
-| Starter | ₹1,999 | 1x Starter allowance | 1 at a time |
-| Pro | ₹4,999 | 2x Starter | 1 at a time |
-| Premium | ₹9,999 | 10x Starter | 2 at a time |
-| Clinics and platforms | ₹25,000 | 5,000 scans included | 10 profiles, 4 devices each |
+| Pre-launch, until 31 December 2026 | ₹7,999 | Unlimited | Unlimited |
+| From launch on 1 January 2027 | ₹11,999 | Unlimited | Unlimited |
 
-On the clinics and platforms plan, scans beyond 5,000 in a month are billed in slabs: ₹10 each up to 25,000, ₹8 up to 1,00,000, and ₹6 above that. Annual billing gives two months free on practitioner plans. Every scan includes the skin analysis report at no extra charge.
+Every scan includes the skin analysis report at no extra charge, so the bill does not rise with use.
 
 There is no room to build, no import, and adding a branch means adding a login or device rather than buying hardware. We discuss the branch question in [standardising imaging across clinic branches](/blog/standardising-imaging-across-clinic-branches/).
 
@@ -60,7 +58,7 @@ Then:
 
 > Monthly return = (extra conversions + extra renewals) × average package value
 
-**Worked example.** A clinic on the Pro plan (₹4,999) with an average package of ₹18,000 needs just one additional package every few months to cover the subscription, because one package equals about 3.6 months of the plan. Anything above that is margin. We go deeper, including how to measure the uplift honestly, in the [ROI of 3D imaging for aesthetic clinics](/blog/roi-of-3d-imaging-aesthetic-clinic/).
+**Worked example.** A clinic paying ₹11,999 a month with an average package of ₹18,000 covers the subscription with one additional package a month, because one package equals about 1.5 months of the plan by value. On package margin rather than value, allow for about two. We go deeper, including how to measure the uplift honestly, in the [ROI of 3D imaging for aesthetic clinics](/blog/roi-of-3d-imaging-aesthetic-clinic/).
 
 ## Hidden costs to check with any vendor
 

@@ -28,7 +28,7 @@ Scan before any marking or numbing cream. Use the 3D model to discuss the plan, 
 
 ### 2. Annotate the plan
 
-Mark injection zones, planned depth notes or reference points directly on the model. On Edebo, annotation is available on Pro and Premium plans, and markings stay with the patient's 3D record.
+Mark injection zones, planned depth notes or reference points directly on the model. On Edebo, annotation is included, and markings stay with the patient's 3D record.
 
 ### 3. Optional immediate post-treatment scan
 

@@ -11,7 +11,7 @@ faq:
   - q: "What data should flow between imaging and clinic software?"
     a: "Usually patient identifiers and appointment context into the imaging system, and scan links, reports, measurements and consent status back to the record. Raw 3D files often stay in the imaging system."
   - q: "Does Edebo integrate with EMRs?"
-    a: "EMR and patient-record integration is included in Edebo's Premium plan, and the clinics and platforms plan adds a scanning and reconstruction API for software partners."
+    a: "Yes. EMR and patient-record integration is included in the Edebo plan, and a scanning and reconstruction API is available for software partners."
 ---
 
 A 3D scan is most useful when it lives where the clinic already works: in the patient record, next to the appointment, the treatment notes and the invoice. If staff have to switch apps, re-type patient details and copy links, imaging quickly becomes optional. Integration fixes that.
@@ -79,6 +79,6 @@ Adding 3D imaging can be a strong differentiator for a CRM or EMR serving aesthe
 
 ## How Edebo integrates
 
-On the Premium plan (₹9,999 a month), Edebo includes EMR and patient-record integration, a full web dashboard and your own brand kit on reports. The clinics and platforms plan (₹25,000 a month) adds a scanning and reconstruction API, an organisation dashboard with role controls, white-label options and volume rates. Patient report share links do not expire, so links stored in a record keep working.
+Edebo includes EMR and patient-record integration, a full web dashboard and your own brand kit on reports. Software partners can also use a scanning and reconstruction API, an organisation dashboard with role controls and white-label options. Patient report share links do not expire, so links stored in a record keep working.
 
 For industry partnerships beyond software, see [3D imaging for aesthetic pharma and device companies](/blog/3d-imaging-for-aesthetic-pharma-companies/), and for multi-branch rollouts, [standardising imaging across clinic branches](/blog/standardising-imaging-across-clinic-branches/).

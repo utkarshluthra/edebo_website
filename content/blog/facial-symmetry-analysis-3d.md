@@ -74,4 +74,4 @@ Perfect symmetry is neither achievable nor desirable. Faces that are mirrored to
 
 Symmetry analysis is sensitive to head position and expression. Keep the head level and facing forward, the expression neutral, and the hair off the face. Even lighting matters less for 3D symmetry than for photos, but it still affects model quality. See our [capture tips](/blog/3d-scan-lighting-and-capture-tips/).
 
-Edebo measures volume, symmetry and contour from each phone scan, and annotation on Pro and Premium lets you mark areas of asymmetry directly on the patient's 3D model.
+Edebo measures volume, symmetry and contour from each phone scan, and annotation lets you mark areas of asymmetry directly on the patient's 3D model.

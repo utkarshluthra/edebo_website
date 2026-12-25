@@ -39,7 +39,7 @@ Our [standardised before-and-after protocol](/blog/standardised-before-after-pho
 
 Visual comparison alone invites debate. Consistent skin analysis gives a score for visible pigmentation, redness, texture and pores from each capture, so you can show a trend line across visits.
 
-Edebo returns a skin profile and skin analysis report with every scan at the same scan rate, covering pigmentation, redness, texture and pores. These scores describe visible features consistently over time; they are not a diagnosis. Read more in [in-clinic skin analysis explained](/blog/in-clinic-skin-analysis-explained/).
+Edebo returns a skin profile and skin analysis report with every scan at no extra charge, covering pigmentation, redness, texture and pores. These scores describe visible features consistently over time; they are not a diagnosis. Read more in [in-clinic skin analysis explained](/blog/in-clinic-skin-analysis-explained/).
 
 ## Talking about progress and relapse
 

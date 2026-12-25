@@ -11,7 +11,7 @@ faq:
   - q: "Can 3D imaging data be used as clinical evidence?"
     a: "3D measurements can support observational evidence when collected under a defined protocol with proper consent and ethics approvals. Claims must follow applicable regulations and avoid overstating what a measurement shows."
   - q: "Does Edebo offer an API for partners?"
-    a: "Yes. Edebo's clinics and platforms plan includes a scanning and reconstruction API, an organisation dashboard with role controls and white-label options."
+    a: "Yes. Edebo offers a scanning and reconstruction API, an organisation dashboard with role controls and white-label options for industry partners."
 ---
 
 Aesthetic pharma and device companies face the same documentation problem as their customer clinics, only at scale. A dermal filler adds volume; a contouring device changes shape; a skin product changes texture or tone. Yet the evidence that reaches doctors and patients is often a handful of photos with all the distortions of 2D imaging. Phone-based 3D imaging gives the industry a way to make results measurable across many clinics.
@@ -69,7 +69,7 @@ Handled this way, a measurement programme becomes a long-term relationship asset
 
 ## How Edebo works with industry partners
 
-Edebo serves dermal filler and injectable makers, aesthetic device manufacturers and clinic software platforms alongside clinics. The clinics and platforms plan, at ₹25,000 a month, includes 5,000 scans, up to 10 practitioner profiles with four devices each, a scanning and reconstruction API, an organisation dashboard with role controls, and white-label options, with falling per-scan rates at higher volumes.
+Edebo serves dermal filler and injectable makers, aesthetic device manufacturers and clinic software platforms alongside clinics. Partners can use a scanning and reconstruction API, an organisation dashboard with role controls, and white-label options. Write to support@edebo.in to discuss a partnership.
 
 Edebo is a measurement and visualisation tool, not a diagnostic device, and that boundary keeps partner programmes on firm ground: the scan measures change; clinical and regulatory teams decide what claims are appropriate.
 

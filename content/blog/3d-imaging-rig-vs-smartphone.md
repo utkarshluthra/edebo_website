@@ -11,7 +11,7 @@ faq:
   - q: "What should I ask a 3D imaging vendor?"
     a: "Ask about published accuracy against a reference system, where scan data is stored, how consent is recorded, what the total five-year cost is, and whether the system works in more than one room or branch."
   - q: "Can one 3D imaging subscription cover several doctors?"
-    a: "It depends on the vendor. Edebo's practitioner plans allow one or two devices, and its clinics and platforms plan covers up to 10 practitioner profiles with four devices each."
+    a: "It depends on the vendor. Before you subscribe, ask how many practitioner profiles and devices the price covers, and whether scans are capped."
 ---
 
 Once a clinic decides it wants 3D imaging, the next decision is what kind. The market splits into three families: fixed multi-camera rigs, handheld scanners, and smartphone-based systems. Each makes sense for a different clinic. This guide lays out the trade-offs honestly.
@@ -80,4 +80,4 @@ Whatever you choose, ask every vendor these questions:
 
 ## Where Edebo sits
 
-Edebo is a smartphone-based system built for Indian aesthetic clinics. It captures face, hairline and body; returns volume, symmetry and contour measurements and a skin analysis report with every scan; aligns follow-up scans for comparison; and keeps data encrypted, stored and processed in India, never used to train models. Plans start at ₹1,999 a month for a single practitioner, with a ₹25,000 monthly plan for clinics and platforms that need many profiles and devices.
+Edebo is a smartphone-based system built for Indian aesthetic clinics. It captures face, hairline and body; returns volume, symmetry and contour measurements and a skin analysis report with every scan; aligns follow-up scans for comparison; and keeps data encrypted, stored and processed in India, never used to train models. One plan with unlimited scans and tests: ₹7,999 a month before launch and ₹11,999 a month from 1 January 2027.

@@ -1046,3 +1046,20 @@ body{overflow-x:clip}
 /* pricing: scan allowance as multiples of Starter */
 .credits b{font-size:1.6rem;letter-spacing:-0.02em}
 .credits span{font-size:13.5px}
+
+/* pricing: one plan */
+.one{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-top:36px;border-radius:26px;overflow:hidden;background:var(--white);border:1px solid var(--line)}
+.one [hidden]{display:none}
+.one__price{background:var(--ink);color:var(--white);padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.one__price .tier__name{color:var(--lilac-hi)}
+.one__price .tier__price{margin:18px 0 10px}
+.one__price .tier__price .amt{font-size:clamp(3.2rem,6.4vw,5rem)}
+.one__price .tier__price .per{color:var(--on-dark-soft)}
+.one__next{font-weight:700;color:var(--lilac-hi);margin:0}
+.one__price .btn{margin-top:28px}
+.one__fine{margin:18px 0 0;font-size:13px;color:var(--on-dark-soft)}
+.one__inc.tier{border:none;border-radius:0;padding:clamp(28px,4vw,52px)}
+.one__big{font-family:var(--f-display);font-weight:700;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.12;letter-spacing:-0.02em;color:var(--violet);margin:0 0 26px}
+.one__inc.tier ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 26px;margin:0;flex:none}
+@media (max-width:860px){.one{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.one__inc.tier ul{grid-template-columns:minmax(0,1fr)}}

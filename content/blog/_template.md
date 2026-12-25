@@ -34,5 +34,5 @@ The build fails if a /blog/ link points to a post that does not exist.
 
 - Edebo is a measurement and visualisation tool, not a diagnostic device. Never write "diagnose", "clinically validated" or "most accurate".
 - Do not invent accuracy figures. Cite published studies by name, or say "Edebo's own validation results will be published".
-- Public pricing shows plan scan limits as multiples (2x Starter, 10x Starter), never credit counts.
+- Edebo has one public price: ₹11,999 a month with unlimited scans and tests, from launch on 1 January 2027 (₹7,999 a month before launch).
 - Every patient image needs documented consent.

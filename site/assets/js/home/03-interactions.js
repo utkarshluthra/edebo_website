@@ -147,30 +147,22 @@ function vaultScroll(){if(!vault)return;var r=secSec.getBoundingClientRect(),vh=
   (function fr(t){if(vis){var w=cv.width,h=cv.height;cx.clearRect(0,0,w,h);var sw=((t*0.00025)%1)*2.4-1.2;pts.forEach(function(p){var on=Math.max(0,1-Math.abs(p[1]-sw)*5);cx.fillStyle='rgba('+Math.round(167+80*on)+','+Math.round(139+100*on)+',250,'+(0.35+0.65*on).toFixed(2)+')';cx.beginPath();cx.arc(w/2+p[0]*w*0.36,h/2+p[1]*h*0.36,(1.6+2.2*on)*(w/400),0,6.283);cx.fill();});}if(!reduce)requestAnimationFrame(fr);})(0);
 })();
 
+/* ---------- launch pricing: 7,999 until launch, 11,999 from 1 Jan 2027 00:00 IST ---------- */
+var LAUNCHED=Date.now()>=Date.parse('2027-01-01T00:00:00+05:30'),PRICE=LAUNCHED?11999:7999;
+document.querySelectorAll('[data-when]').forEach(function(el){el.hidden=(el.getAttribute('data-when')==='live')!==LAUNCHED;});
+
 /* ---------- practice calculator ---------- */
 (function(){
-  var s=document.getElementById('cScans');if(!s) return;var k=document.getElementById('cPkg'),plan='pro';
-  var P={starter:{p:1999,c:100},pro:{p:4999,c:200},premium:{p:9999,c:1000}};
+  var s=document.getElementById('cScans');if(!s) return;var k=document.getElementById('cPkg');
   function fill(r){r.style.setProperty('--f',((r.value-r.min)/(r.max-r.min)*100)+'%');}
-  function upd(){var n=+s.value,pkg=+k.value,pl=P[plan];document.getElementById('oScans').textContent=inr(n);document.getElementById('oPkg').textContent='₹'+inr(pkg);
-    var per=pl.p/Math.min(n,pl.c);document.getElementById('oPer').textContent='₹'+(per<10?per.toFixed(2):inr(per));
-    var mo=pkg/pl.p;document.getElementById('oMonths').textContent=mo>=10?Math.round(mo):mo.toFixed(1);
-    document.getElementById('calc').classList.toggle('is-over',n>pl.c);fill(s);fill(k);}
-  s.addEventListener('input',upd);k.addEventListener('input',upd);segWire('cPlan','data-p',function(v){plan=v;upd();});upd();
+  function upd(){var n=+s.value,pkg=+k.value;document.getElementById('oScans').textContent=inr(n);document.getElementById('oPkg').textContent='₹'+inr(pkg);
+    var per=PRICE/n;document.getElementById('oPer').textContent='₹'+(per<10?per.toFixed(2):inr(per));
+    var mo=pkg/PRICE;document.getElementById('oMonths').textContent=mo>=10?Math.round(mo):mo.toFixed(1);fill(s);fill(k);}
+  s.addEventListener('input',upd);k.addEventListener('input',upd);upd();
 })();
 
 /* ---------- comparison focus ---------- */
 segWire('vsPick','data-c',function(c){document.querySelectorAll('#vsTable [data-col]').forEach(function(cell){var me=cell.getAttribute('data-col');cell.classList.toggle('dim',c!=='all'&&me!==c);cell.classList.toggle('foc',c!=='all'&&me===c);});});
 
-/* ---------- pricing ---------- */
-(function(){
-  var state={cur:'inr',bill:'mo'},ps=document.getElementById('pScans');
-  function plat(){if(!ps)return;var n=+ps.value,usd=state.cur==='usd',base=usd?299:25000,r=usd?[0.12,0.10,0.07]:[10,8,6];var o=Math.max(0,n-5000),tot=base+Math.min(o,20000)*r[0]+Math.min(Math.max(o-20000,0),75000)*r[1]+Math.max(o-95000,0)*r[2];
-    document.getElementById('opScans').textContent=inr(n);document.getElementById('opTotal').textContent=usd?'$'+Math.round(tot).toLocaleString('en-US'):'₹'+inr(tot);document.getElementById('opPer').textContent=n>0?(usd?'$'+(tot/n).toFixed(3):'₹'+(tot/n).toFixed(2)):'–';ps.style.setProperty('--f',(n/ps.max*100)+'%');}
-  function apply(){document.querySelectorAll('#pricing .amt').forEach(function(el){var v=el.getAttribute('data-'+state.cur+'-'+state.bill)||el.getAttribute('data-'+state.cur+'-mo');if(v!=null)el.textContent=v;});document.querySelectorAll('#pricing .per--bill').forEach(function(el){el.textContent=state.bill==='yr'?'/yr':'/mo';});document.querySelectorAll('#pricing td[data-inr]').forEach(function(el){el.textContent=el.getAttribute('data-'+state.cur);});plat();}
-  segWire('curSeg','data-cur',function(v){state.cur=v;apply();});segWire('billSeg','data-bill',function(v){state.bill=v;apply();});
-  segWire('trackSeg','data-track',function(v){document.querySelectorAll('.price-view').forEach(function(pv){pv.hidden=pv.getAttribute('data-view')!==v;});document.getElementById('billSeg').hidden=(v!=='practice');measure();});
-  if(ps)ps.addEventListener('input',plat);apply();
-})();
 frame();
 })();

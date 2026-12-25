@@ -55,7 +55,7 @@ Avoid superlatives you cannot support, comparisons with named competitors, and m
 - **Aligned comparisons** remove angle and pose as variables, so a 3D before-and-after is harder to fake by accident.
 - **Measured change** gives you a factual way to describe a result: "about 1 ml of midface volume restored, measured at two weeks."
 - **Rotatable views** show results from every side instead of one flattering angle.
-- **Branded reports**: on Edebo's Premium plan, your own brand kit appears on reports and shared views, and social media integration helps share consented results consistently.
+- **Branded reports**: on Edebo, your own brand kit appears on reports and shared views, and social media integration helps share consented results consistently.
 
 ## Content ideas that build trust without patient images
 

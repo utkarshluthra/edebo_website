@@ -37,7 +37,7 @@ A 3D scan captures the forehead, temples, hairline and visible scalp shape in on
 - **mark** the proposed new hairline and recipient zones directly on the model,
 - estimate the **surface area** of zones to be treated.
 
-On Edebo, annotation and markings on the face, hairline and body are available on Pro and Premium plans.
+On Edebo, annotation and markings on the face, hairline and body are included.
 
 ## A 3D workflow for hair transplant clinics
 
